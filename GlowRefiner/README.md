@@ -2,7 +2,7 @@
 
 **Glow-aware Refinement Network for Nighttime Image Dehazing**
 
-NTIRE 2026 Nighttime Image Dehazing Challenge @ CVPR 2026 - **5th Place** (PSNR 26.018)
+NTIRE 2026 Nighttime Image Dehazing Challenge @ CVPR 2026 - **8th Place** (PSNR 26.018)
 
 ## Overview
 
@@ -31,6 +31,12 @@ pip install torch torchvision numpy pillow tqdm
 ```
 
 ## Quick Start
+
+### Download Pretrained Weights
+
+The pretrained GlowRefiner model is included in `checkpoints/glow_refiner.pth`.
+
+For Restormer backbone, download the deraining pretrained weights from the [official repository](https://github.com/swz30/Restormer).
 
 ### Inference
 
